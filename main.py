@@ -1,12 +1,10 @@
-class employee:
+class square:
 
-    def __init__(self):
-        print('Employee created')
+    def __init__(self,side):
+        self.side = side
 
+    def area(self):
+        print(self.side*self.side)
 
-
-    def __del__(self):
-        print("destructer called, Employee deleted")
-
-obj = employee()
-del obj
+area1 = square(10)
+area1.area()
